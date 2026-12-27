@@ -18,8 +18,7 @@ import {
   ShotDifficulty,
   ShotSuggestion,
   STANDARD_BOARD_GEOMETRY,
-} from '../board/types';
-
+  } from './types';
 export interface AimCalculationOptions {
   /** Include single-cushion bank shots alongside direct pocket shots */
   includeBankShots?: boolean;
