@@ -55,7 +55,7 @@ const PRACTICE_BOARDS: Array<{ id: string; label: string; fileName: string; src:
     id: 'tournament-green',
     label: 'Tournament Green',
     fileName: 'sample-carrom-board.jpg',
-    src: '/src/assets/images/sample_carrom_board_1798293358371.jpg',
+    src: '/sample_carrom_board_1798293358371.jpg',
   },
   {
     id: 'dense-green',
