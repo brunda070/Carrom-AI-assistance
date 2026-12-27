@@ -15,26 +15,27 @@ import {
   relabelPieces,
   ShotSuggestion,
   STANDARD_BOARD_GEOMETRY,
-} from './modules/board/types';
-import { coinDetector } from './modules/recognition/coinDetector';
-import { geminiCoinDetector } from './modules/recognition/geminiCoinDetector';
+} from './types';
+import { coinDetector } from './coinDetector';
+import { geminiCoinDetector } from './geminiCoinDetector';
 import {
   captureFileSynchronously,
   formatBytes,
   ImmediateFileCapture,
   loadHtmlImageSafe,
   prepareBoardImageFile,
-} from './modules/recognition/imageLoader';
-import { aimCalculator } from './modules/physics/aimCalculator';
+} from './imageLoader';
+import { aimCalculator } from './aimCalculator';
 import {
   isNativePlatform,
   pickBoardPhotoNative,
   registerAndroidBackButton,
-} from './modules/platform/nativeBridge';
-import { NavigationChrome } from './components/NavigationChrome';
-import { BoardCanvas } from './components/BoardCanvas';
-import { PositionsView } from './components/PositionsView';
-import { ShotsView } from './components/ShotsView';
+} from './nativeBridge';
+i
+import { NavigationChrome } from './NavigationChrome';
+import { BoardCanvas } from './BoardCanvas';
+import { ShotsView } from './ShotsView';
+import { ModulesView } from './ModulesView';
 import { ModulesView } from './components/ModulesView';
 import {
   AlertCircle,
