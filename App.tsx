@@ -34,7 +34,7 @@ import {
 import { NavigationChrome } from './NavigationChrome';
 import { BoardCanvas } from './BoardCanvas';
 import { ShotsView } from './ShotsView';
-import { ModulesView } from './components/ModulesView';
+import { ModulesView } from "./ModulesView";
 import {
   AlertCircle,
   ArrowDown,
