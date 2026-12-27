@@ -31,11 +31,9 @@ import {
   pickBoardPhotoNative,
   registerAndroidBackButton,
 } from './nativeBridge';
-i
 import { NavigationChrome } from './NavigationChrome';
 import { BoardCanvas } from './BoardCanvas';
 import { ShotsView } from './ShotsView';
-import { ModulesView } from './ModulesView';
 import { ModulesView } from './components/ModulesView';
 import {
   AlertCircle,
