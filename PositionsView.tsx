@@ -7,7 +7,7 @@ import {
   PieceType,
   PocketId,
   Point2D,
-} from '../modules/board/types';
+} from './types';
 import { BoardCanvas } from './BoardCanvas';
 import { Check, Crosshair, Loader2, Plus, Trash2 } from 'lucide-react';
 
