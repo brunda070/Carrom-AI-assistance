@@ -1,5 +1,5 @@
 import React from 'react';
-import { AppScreen } from '../modules/board/types';
+import { AppScreen } from './types';
 import { Blocks, Compass, Crosshair, Layers, Upload } from 'lucide-react';
 
 interface NavigationChromeProps {
