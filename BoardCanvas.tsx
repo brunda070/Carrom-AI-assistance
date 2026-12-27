@@ -9,10 +9,10 @@ import {
   Point2D,
   ShotSuggestion,
   STANDARD_BOARD_GEOMETRY,
-} from '../modules/board/types';
-import { Loader2, Upload } from 'lucide-react';
-import { isLikelyImageFile } from '../modules/recognition/imageLoader';
 
+import { Loader2, Upload } from 'lucide-react';
+import { isLikelyImageFile } from './imageLoader';
+} from './types';
 interface BoardCanvasProps {
   boardImage: BoardImageState | null;
   pieces: BoardPiece[];
