@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { coinDetector } from '../modules/recognition/coinDetector';
-import { aimCalculator } from '../modules/physics/aimCalculator';
+import { coinDetector } from './coinDetector';
+import { aimCalculator } from './aimCalculator';
 import { Check, Copy } from 'lucide-react';
 
 const KOTLIN_BLUEPRINT = `// Separated module interfaces for Android (Kotlin + Jetpack Compose)
