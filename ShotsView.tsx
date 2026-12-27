@@ -7,7 +7,7 @@ import {
   PocketId,
   Point2D,
   ShotSuggestion,
-} from '../modules/board/types';
+} from './types';
 import { BoardCanvas } from './BoardCanvas';
 import { Loader2, RefreshCw } from 'lucide-react';
 
