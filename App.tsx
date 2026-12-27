@@ -61,13 +61,13 @@ const PRACTICE_BOARDS: Array<{ id: string; label: string; fileName: string; src:
     id: 'dense-green',
     label: 'Dense Mid-Game',
     fileName: 'practice-dense-green.jpg',
-    src: '/src/assets/images/practice_board_dense_green_1798294183017.jpg',
+    src: '/practice_board_dense_green_1798294183017.jpg',
   },
   {
     id: 'classic-wood',
     label: 'Classic Birch Wood',
     fileName: 'practice-classic-wood.jpg',
-    src: '/src/assets/images/practice_board_classic_wood_1798294180902.jpg',
+    src: '/practice_board_classic_wood_1798294180902.jpg',
   },
 ];
 
