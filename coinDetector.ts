@@ -27,7 +27,7 @@ import {
   Point2D,
   relabelPieces,
   STANDARD_BOARD_GEOMETRY,
-} from '../board/types';
+} from './types';
 import { loadDrawableImage } from './imageLoader';
 
 export interface CoinDetector {
